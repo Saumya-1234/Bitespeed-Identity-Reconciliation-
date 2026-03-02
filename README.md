@@ -4,10 +4,9 @@ A backend web service that identifies and tracks customers across multiple purch
 
 ## 🔗 Hosted Endpoint
 
-> **Base URL:** `https://identity-reconciliation-ippz.onrender.com`
+> **Base URL:** `https://bitespeed-identity-reconciliation-ni33.onrender.com'
 >
-> **Endpoint:** `POST https://identity-reconciliation-ippz.onrender.com/identify`
-
+> **Endpoint:** `POST https://bitespeed-identity-reconciliation-ni33.onrender.com/identify'
 ## 📦 Tech Stack
 
 - **Runtime:** Node.js
@@ -25,8 +24,8 @@ A backend web service that identifies and tracks customers across multiple purch
 ### Installation
 
 ```bash
-git clone https://github.com/saby9211/Identity-Reconciliation.git
-cd Identity-Reconciliation
+git clone https://github.com/Saumya-1234/Bitespeed-Identity-Reconciliation
+cd Bitespeed-Identity-Reconciliation
 npm install
 ```
 
